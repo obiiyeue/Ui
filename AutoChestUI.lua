@@ -36,6 +36,11 @@ local MainCorner = Instance.new("UICorner")
 MainCorner.CornerRadius = UDim.new(0, 14)
 MainCorner.Parent = Main
 
+-- Scale the entire panel down to 60% of its original size
+local MainScale = Instance.new("UIScale")
+MainScale.Scale = 0.6
+MainScale.Parent = Main
+
 -- ===================== TITLE =====================
 local Title = Instance.new("TextLabel")
 Title.Name = "Title"
